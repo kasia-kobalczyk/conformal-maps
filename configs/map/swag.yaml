@@ -1,0 +1,19 @@
+# Map (NCA + lambda * distance penalty); lambda is given on the command line.
+# Loss and penalty are within-batch, so the per-device batch size matters; 1 GPU, 48 GB.
+benchmark: swag
+base_model: Qwen/Qwen3-Embedding-0.6B
+revision: c54f2e6e80b2d7b7de06f51cec4959f6b3e03418
+seed: 0
+n_snapshots: 10
+warmup_steps: 100
+training:
+  learning_rate: 2.0e-05
+  num_train_epochs: 25
+  per_device_train_batch_size: 128
+  gradient_accumulation_steps: 4
+  per_device_eval_batch_size: 256
+  bf16: true
+  dataloader_drop_last: true
+  dataloader_num_workers: 4
+  logging_steps: 5
+  gradient_checkpointing: true
