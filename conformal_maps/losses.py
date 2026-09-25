@@ -27,7 +27,7 @@ class MapLoss(nn.Module):
         D = cosine_distance_matrix(emb)
 
         # NCA with eta ~ LogUniform[0.1, 100], one draw per anchor, so the geometry is trained for a
-        # range of kernel scales rather than one. The sum includes the anchor itself.
+        # range of kernel scales rather than one. 
         eta = torch.pow(10.0, torch.rand(D.shape[0]) * 3 - 1).to(emb.device)[:, None]
         K = torch.exp(-eta * D)
         same = (y[:, None] == y[None, :]).float()
