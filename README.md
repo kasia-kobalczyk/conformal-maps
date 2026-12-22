@@ -9,7 +9,7 @@
 
 
 ## Overview
-This repository contains the official implementation of the ICLR 2027 paper *Conformal Maps for LLM Evaluation: Learning Behavior-Aware Instruction Geometry*.
+This repository contains the official implementation of the ICLR 2027 paper [*Conformal Maps for LLM Evaluation: Learning Behavior-Aware Instruction Geometry*](https://openreview.net/pdf?id=rXNJlCzWCL).
 It provides code to:
 - Train conformal maps and the end-to-end classifier baseline
 - Select, calibrate and evaluate the six conformal pipelines compared in the paper
@@ -158,6 +158,7 @@ pouplin2027conformal,
 title={Conformal Maps for {LLM} Evaluation: Learning Behavior-Aware Instruction Geometry},
 author={Thomas Pouplin and Katarzyna Kobalczyk and Mihaela van der Schaar},
 booktitle={The Fifteenth International Conference on Learning Representations},
-year={2027}
+year={2027},
+url={https://openreview.net/forum?id=rXNJlCzWCL}
 }
 ```
