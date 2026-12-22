@@ -1,5 +1,9 @@
 # Conformal Maps for LLM Evaluation: Learning Behavior-Aware Instruction Geometry
 
+Thomas Pouplin\*, Katarzyna Kobalczyk\*, Mihaela van der Schaar (University of Cambridge). \*Equal contribution.
+
+Published as a conference paper at ICLR 2027.
+
 This is the code to reproduce the main results of the paper: Figure 4 and the geometry
 analyses (Figure 3, Table 2). It covers the five benchmarks, the Qwen3-4B-Thinking target policy and
 data split seed 0. The comparison has six pipelines:
@@ -114,3 +118,15 @@ seed-0 runs of this repository.
 
 `--seed k` in `train_map.py`, `train_classifier.py` and `evaluate.py` changes the data split and the
 training seed together.
+
+
+## Citation
+
+```bibtex
+@inproceedings{pouplin2027conformal,
+  title     = {Conformal Maps for {LLM} Evaluation: Learning Behavior-Aware Instruction Geometry},
+  author    = {Pouplin, Thomas and Kobalczyk, Katarzyna and van der Schaar, Mihaela},
+  booktitle = {International Conference on Learning Representations},
+  year      = {2027}
+}
+```
